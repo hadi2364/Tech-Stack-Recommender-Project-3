@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+rich
+streamlit
+python-dotenv
+reportlab
